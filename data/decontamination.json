@@ -1,0 +1,72 @@
+{
+ "criterion": "cos>=0.97 or (phash<=3 & cos>=0.8)",
+ "within": "also cos>=0.95 in ['fitzpatrick17k-c', 'med-node']",
+ "test_sets": {
+  "derm7pt-clinic": {
+   "images": 1011,
+   "dropped": 0,
+   "dropped_by_source": {},
+   "kept": 1011,
+   "groups_before": 1011,
+   "groups_after": 1009,
+   "group_merges": 2
+  },
+  "derm7pt-derm": {
+   "images": 1011,
+   "dropped": 1,
+   "dropped_by_source": {
+    "isic-archive": 1
+   },
+   "kept": 1010,
+   "groups_before": 1010,
+   "groups_after": 1010,
+   "group_merges": 0
+  },
+  "dermacon-in": {
+   "images": 5450,
+   "dropped": 0,
+   "dropped_by_source": {},
+   "kept": 5450,
+   "groups_before": 3002,
+   "groups_after": 3002,
+   "group_merges": 0
+  },
+  "fitzpatrick17k-c": {
+   "images": 11394,
+   "dropped": 835,
+   "dropped_by_source": {
+    "derm1m": 793,
+    "derm-conditions-2025": 2,
+    "vitiligo-2025": 37,
+    "mcsi": 1,
+    "sinha-swain-10": 2
+   },
+   "kept": 10559,
+   "groups_before": 10559,
+   "groups_after": 10311,
+   "group_merges": 262
+  },
+  "med-node": {
+   "images": 170,
+   "dropped": 4,
+   "dropped_by_source": {
+    "derm1m": 4
+   },
+   "kept": 166,
+   "groups_before": 166,
+   "groups_after": 160,
+   "group_merges": 6
+  },
+  "pad-ufes-20": {
+   "images": 2298,
+   "dropped": 2282,
+   "dropped_by_source": {
+    "isic-archive": 2282
+   },
+   "kept": 16,
+   "groups_before": 16,
+   "groups_after": 16,
+   "group_merges": 0
+  }
+ }
+}

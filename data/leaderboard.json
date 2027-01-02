@@ -1,0 +1,472 @@
+{
+ "matches": [
+  "derm7pt-clinic/malignancy",
+  "derm7pt-clinic/diagnosis",
+  "derm7pt-derm/malignancy",
+  "derm7pt-derm/diagnosis",
+  "dermacon-in/diagnosis",
+  "fitzpatrick17k-c/malignancy",
+  "fitzpatrick17k-c/diagnosis",
+  "med-node/malignancy",
+  "med-node/diagnosis"
+ ],
+ "board": [
+  {
+   "encoder": "dermfm-zero",
+   "elo": 1461,
+   "elo_lo": 1251,
+   "elo_hi": 1523,
+   "mean_rank": 1.43,
+   "matches": 7,
+   "position_ci": [
+    1,
+    2
+   ],
+   "position_range": [
+    1,
+    1
+   ],
+   "position_share": 1.0,
+   "above_next": 0.967,
+   "position_without_one_set": [
+    1,
+    1
+   ]
+  },
+  {
+   "encoder": "make",
+   "elo": 1253,
+   "elo_lo": 1157,
+   "elo_hi": 1311,
+   "mean_rank": 4.11,
+   "matches": 9,
+   "position_ci": [
+    1,
+    5
+   ],
+   "position_range": [
+    2,
+    3
+   ],
+   "position_share": 0.8,
+   "above_next": 0.786,
+   "position_without_one_set": [
+    2,
+    3
+   ]
+  },
+  {
+   "encoder": "dermlip-b16",
+   "elo": 1219,
+   "elo_lo": 1143,
+   "elo_hi": 1268,
+   "mean_rank": 4.67,
+   "matches": 9,
+   "position_ci": [
+    2,
+    5
+   ],
+   "position_range": [
+    2,
+    6
+   ],
+   "position_share": 0.4,
+   "above_next": 0.758,
+   "position_without_one_set": [
+    3,
+    4
+   ]
+  },
+  {
+   "encoder": "dermlip-panderm-b",
+   "elo": 1182,
+   "elo_lo": 1094,
+   "elo_hi": 1241,
+   "mean_rank": 5.33,
+   "matches": 9,
+   "position_ci": [
+    2,
+    7
+   ],
+   "position_range": [
+    2,
+    5
+   ],
+   "position_share": 0.2,
+   "above_next": 0.705,
+   "position_without_one_set": [
+    2,
+    6
+   ]
+  },
+  {
+   "encoder": "medsiglip-448",
+   "elo": 1146,
+   "elo_lo": 1063,
+   "elo_hi": 1213,
+   "mean_rank": 6.0,
+   "matches": 9,
+   "position_ci": [
+    3,
+    8
+   ],
+   "position_range": [
+    4,
+    7
+   ],
+   "position_share": 0.4,
+   "above_next": 0.562,
+   "position_without_one_set": [
+    3,
+    6
+   ]
+  },
+  {
+   "encoder": "dinov3-l16",
+   "elo": 1134,
+   "elo_lo": 1052,
+   "elo_hi": 1200,
+   "mean_rank": 6.22,
+   "matches": 9,
+   "position_ci": [
+    3,
+    8
+   ],
+   "position_range": [
+    3,
+    7
+   ],
+   "position_share": 0.2,
+   "above_next": 0.489,
+   "position_without_one_set": [
+    5,
+    8
+   ]
+  },
+  {
+   "encoder": "panderm-l",
+   "elo": 1106,
+   "elo_lo": 1056,
+   "elo_hi": 1202,
+   "mean_rank": 6.78,
+   "matches": 9,
+   "position_ci": [
+    3,
+    8
+   ],
+   "position_range": [
+    4,
+    7
+   ],
+   "position_share": 0.2,
+   "above_next": 0.968,
+   "position_without_one_set": [
+    5,
+    9
+   ]
+  },
+  {
+   "encoder": "dinov3-b16",
+   "elo": 1023,
+   "elo_lo": 962,
+   "elo_hi": 1088,
+   "mean_rank": 8.44,
+   "matches": 9,
+   "position_ci": [
+    7,
+    11
+   ],
+   "position_range": [
+    8,
+    9
+   ],
+   "position_share": 0.5,
+   "above_next": 0.509,
+   "position_without_one_set": [
+    8,
+    10
+   ]
+  },
+  {
+   "encoder": "derm-foundation",
+   "elo": 1013,
+   "elo_lo": 964,
+   "elo_hi": 1113,
+   "mean_rank": 8.67,
+   "matches": 9,
+   "position_ci": [
+    6,
+    11
+   ],
+   "position_range": [
+    8,
+    10
+   ],
+   "position_share": 0.3,
+   "above_next": 0.786,
+   "position_without_one_set": [
+    7,
+    12
+   ]
+  },
+  {
+   "encoder": "siglip2-b16",
+   "elo": 1002,
+   "elo_lo": 899,
+   "elo_hi": 1038,
+   "mean_rank": 8.89,
+   "matches": 9,
+   "position_ci": [
+    8,
+    12
+   ],
+   "position_range": [
+    9,
+    11
+   ],
+   "position_share": 0.5,
+   "above_next": 0.776,
+   "position_without_one_set": [
+    6,
+    11
+   ]
+  },
+  {
+   "encoder": "panderm-b",
+   "elo": 947,
+   "elo_lo": 879,
+   "elo_hi": 1010,
+   "mean_rank": 10.0,
+   "matches": 9,
+   "position_ci": [
+    9,
+    13
+   ],
+   "position_range": [
+    10,
+    12
+   ],
+   "position_share": 0.3,
+   "above_next": 0.704,
+   "position_without_one_set": [
+    10,
+    14
+   ]
+  },
+  {
+   "encoder": "dinov2-l14",
+   "elo": 913,
+   "elo_lo": 824,
+   "elo_hi": 988,
+   "mean_rank": 10.67,
+   "matches": 9,
+   "position_ci": [
+    10,
+    14
+   ],
+   "position_range": [
+    10,
+    14
+   ],
+   "position_share": 0.2,
+   "above_next": 0.841,
+   "position_without_one_set": [
+    11,
+    12
+   ]
+  },
+  {
+   "encoder": "monet",
+   "elo": 842,
+   "elo_lo": 772,
+   "elo_hi": 923,
+   "mean_rank": 12.0,
+   "matches": 9,
+   "position_ci": [
+    11,
+    16
+   ],
+   "position_range": [
+    12,
+    15
+   ],
+   "position_share": 0.2,
+   "above_next": 0.786,
+   "position_without_one_set": [
+    13,
+    13
+   ]
+  },
+  {
+   "encoder": "convnext-b-in22k",
+   "elo": 798,
+   "elo_lo": 702,
+   "elo_hi": 871,
+   "mean_rank": 12.78,
+   "matches": 9,
+   "position_ci": [
+    13,
+    16
+   ],
+   "position_range": [
+    13,
+    16
+   ],
+   "position_share": 0.2,
+   "above_next": 0.391,
+   "position_without_one_set": [
+    12,
+    16
+   ]
+  },
+  {
+   "encoder": "dinov2-b14",
+   "elo": 785,
+   "elo_lo": 725,
+   "elo_hi": 903,
+   "mean_rank": 13.0,
+   "matches": 9,
+   "position_ci": [
+    12,
+    16
+   ],
+   "position_range": [
+    12,
+    16
+   ],
+   "position_share": 0.1,
+   "above_next": 0.733,
+   "position_without_one_set": [
+    15,
+    16
+   ]
+  },
+  {
+   "encoder": "clip-l14-openai",
+   "elo": 735,
+   "elo_lo": 709,
+   "elo_hi": 869,
+   "mean_rank": 13.78,
+   "matches": 9,
+   "position_ci": [
+    13,
+    16
+   ],
+   "position_range": [
+    13,
+    16
+   ],
+   "position_share": 0.4,
+   "above_next": 1.0,
+   "position_without_one_set": [
+    14,
+    16
+   ]
+  },
+  {
+   "encoder": "biomedclip",
+   "elo": 442,
+   "elo_lo": 430,
+   "elo_hi": 527,
+   "mean_rank": 16.78,
+   "matches": 9,
+   "position_ci": [
+    17,
+    17
+   ],
+   "position_range": [
+    17,
+    17
+   ],
+   "position_share": 1.0,
+   "position_without_one_set": [
+    17,
+    17
+   ]
+  }
+ ],
+ "order": [
+  "dermfm-zero",
+  "make",
+  "dermlip-b16",
+  "dermlip-panderm-b",
+  "medsiglip-448",
+  "dinov3-l16",
+  "panderm-l",
+  "dinov3-b16",
+  "derm-foundation",
+  "siglip2-b16",
+  "panderm-b",
+  "dinov2-l14",
+  "monet",
+  "convnext-b-in22k",
+  "dinov2-b14",
+  "clip-l14-openai",
+  "biomedclip"
+ ],
+ "sensitivity": {
+  "prior 0.1": [
+   "dermfm-zero",
+   "make",
+   "dermlip-b16",
+   "dermlip-panderm-b",
+   "medsiglip-448",
+   "dinov3-l16",
+   "panderm-l",
+   "dinov3-b16",
+   "derm-foundation",
+   "siglip2-b16",
+   "panderm-b",
+   "dinov2-l14",
+   "monet",
+   "convnext-b-in22k",
+   "dinov2-b14",
+   "clip-l14-openai",
+   "biomedclip"
+  ],
+  "equal weight per test-set family": [
+   "dermfm-zero",
+   "make",
+   "dermlip-b16",
+   "dermlip-panderm-b",
+   "medsiglip-448",
+   "dinov3-l16",
+   "derm-foundation",
+   "panderm-l",
+   "siglip2-b16",
+   "dinov3-b16",
+   "dinov2-l14",
+   "panderm-b",
+   "monet",
+   "convnext-b-in22k",
+   "dinov2-b14",
+   "clip-l14-openai",
+   "biomedclip"
+  ],
+  "counting the matches on disclosed training sets": [
+   "dermfm-zero",
+   "make",
+   "dermlip-b16",
+   "dermlip-panderm-b",
+   "medsiglip-448",
+   "dinov3-l16",
+   "panderm-l",
+   "dinov3-b16",
+   "derm-foundation",
+   "siglip2-b16",
+   "panderm-b",
+   "dinov2-l14",
+   "monet",
+   "convnext-b-in22k",
+   "dinov2-b14",
+   "clip-l14-openai",
+   "biomedclip"
+  ]
+ },
+ "left_out": {
+  "dermfm-zero": [
+   "fitzpatrick17k-c"
+  ]
+ },
+ "unranked": []
+}
